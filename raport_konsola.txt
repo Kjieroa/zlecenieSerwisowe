@@ -1,0 +1,9 @@
+============================================
+       Raport zlecen serwisowych
+============================================
+Numer | Klient | Model | Typ klienta | Priorytet | Koszt bazowy | Koszt koncowy
+------------------------------------------------------------
+ZLEC/2026/001 | Marek | 2 | Firma | 2 | 320.00 zl | 345.60 zl
+ZLEC/2026/002 | Towary | 6 | Osoba prywatna | 3 | 660.00 zl | 990.00 zl
+
+Liczba zlecen: 2

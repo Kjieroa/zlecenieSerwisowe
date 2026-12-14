@@ -1,0 +1,5 @@
+-Stworzenie klas i zastosowanie hermetyzacji
+
+-Obliczanie kosztu z uwzględnieniem rabatów i priorytetów
+
+-Walidacja danych i zapis raportu do pliku
